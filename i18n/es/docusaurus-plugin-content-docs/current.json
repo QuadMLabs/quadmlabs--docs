@@ -6,5 +6,9 @@
   "sidebar.projectsSidebar.category.Projects": {
     "message": "Proyectos",
     "description": "The label for category 'Projects' in sidebar 'projectsSidebar'"
+  },
+  "sidebar.projectsSidebar.category.Sprint Workload by Assignee": {
+    "message": "Sprint Workload by Assignee",
+    "description": "The label for category 'Sprint Workload by Assignee' in sidebar 'projectsSidebar'"
   }
 }

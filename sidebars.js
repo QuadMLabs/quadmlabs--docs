@@ -19,6 +19,12 @@ const sidebars = {
           link: { type: 'doc', id: 'project-performance-and-flow-analytics/index' },
           items: [],
         },
+        {
+          type: 'category',
+          label: 'Sprint Workload by Assignee',
+          link: { type: 'doc', id: 'sprint-workload-by-assignee/index' },
+          items: ['sprint-workload-by-assignee/privacy'],
+        },
       ],
     },
   ],
